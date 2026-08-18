@@ -1,6 +1,10 @@
+
+
 # area-multi-selection
 
 > A Vue.js project
+
+Requires Node.js >= 4.0.0 and npm >= 3.0.0.
 
 ## Build Setup
 
